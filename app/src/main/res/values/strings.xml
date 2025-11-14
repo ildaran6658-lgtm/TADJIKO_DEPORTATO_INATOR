@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">TADJIK-POCHINIT</string>
+    <string-array name="status_array">
+        <item>новая</item>
+        <item>принята</item>
+        <item>завершена</item>
+    </string-array>
+    <string-array name="request_types">
+        <item>Ремонт бытовой техники</item>
+        <item>Ремонт компьютеров</item>
+        <item>Вызов мастера на дом</item>
+    </string-array>
+</resources>

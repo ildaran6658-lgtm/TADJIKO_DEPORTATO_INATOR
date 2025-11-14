@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/black"
+    android:paddingTop="16dp">
+
+    <!-- Заголовок с датой и временем -->
+    <TextView
+        android:id="@+id/tvDateTime"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="16.11.2023 12:30:45"
+        android:textAlignment="center"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:padding="16dp"
+        android:background="@color/gray_900"
+        android:textColor="@color/white"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Основной контент -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/gray_900"
+            android:padding="24dp"
+            android:layout_margin="8dp"
+            android:radius="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Создание заявки"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:layout_marginBottom="24dp"
+                android:textAlignment="center" />
+
+            <!-- Поле выбора типа заявки -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Тип заявки"
+                android:textColor="@color/white"
+                android:layout_marginBottom="8dp"
+                android:textSize="16sp" />
+
+            <Spinner
+                android:id="@+id/spType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:padding="12dp"
+                android:backgroundTint="@color/purple_500" />
+
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Имя клиента"
+                android:textColor="@color/white"
+                android:textColorHint="#AAAAAA"
+                android:backgroundTint="@color/purple_500"
+                android:layout_marginBottom="16dp"
+                android:padding="12dp"
+                android:inputType="textPersonName" />
+
+            <EditText
+                android:id="@+id/etPhone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Телефон(+7-123-456-78-90)"
+                android:inputType="phone"
+                android:textColor="@color/white"
+                android:textColorHint="#AAAAAA"
+                android:backgroundTint="@color/purple_500"
+                android:layout_marginBottom="16dp"
+                android:padding="12dp" />
+
+            <!-- Поле выбора даты -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Дата"
+                android:textColor="@color/white"
+                android:layout_marginBottom="8dp"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/btnDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Выберите дату"
+                android:backgroundTint="@color/purple_500"
+                android:layout_marginBottom="16dp"
+                android:padding="12dp" />
+
+            <!-- Поле выбора времени -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Время"
+                android:textColor="@color/white"
+                android:layout_marginBottom="8dp"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/btnTime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Выберите время"
+                android:backgroundTint="@color/purple_500"
+                android:layout_marginBottom="16dp"
+                android:padding="12dp" />
+
+            <EditText
+                android:id="@+id/etIssue"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Описание проблемы"
+                android:textColor="@color/white"
+                android:textColorHint="#AAAAAA"
+                android:backgroundTint="@color/purple_500"
+                android:layout_marginBottom="16dp"
+                android:padding="12dp"
+                android:minLines="3"
+                android:gravity="top|start" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Статус заявки"
+                android:textColor="@color/white"
+                android:layout_marginBottom="8dp"
+                android:textSize="16sp" />
+
+            <Spinner
+                android:id="@+id/spStatus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:padding="12dp"
+                android:backgroundTint="@color/purple_500" />
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Сохранить заявку"
+                android:onClick="onSaveClick"
+                android:backgroundTint="@color/purple_500"
+                android:layout_marginTop="8dp"
+                android:padding="14dp"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>
